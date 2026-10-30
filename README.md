@@ -64,47 +64,153 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Leap is a San Francisco-based energy software company that lets technology brands build and scale
-virtual power plants (VPPs). Its platform aggregates distributed energy resources — residential and
-commercial battery storage, smart thermostats and heat pumps, and EV charging — and gives them a single
-point of integration into wholesale electricity markets and utility grid-service programs across CAISO,
-NYISO and other regions.
+Leap is a San Francisco-based energy software company that lets technology brands build and scale virtual power plants (VPPs). Its platform aggregates distributed energy resources — residential and commercial battery storage, smart thermostats and heat pumps, and EV charging — and gives them a single point of integration into wholesale electricity markets and utility grid-service programs across CAISO, NYISO and other regions. Leap exposes a universal REST API covering meter onboarding and bulk creation, utility data authorization (Leap Connect), enrollment and participation management, market nominations and bidding, real-time dispatch delivery over webhooks or polling, event performance and interval data, and revenue settlement reporting. Partners authenticate with environment-scoped bearer API keys against separate staging and production hosts, and Leap publishes OpenAPI definitions, a dated changelog, an llms.txt index and a public status page.
 
-Website: https://www.leap.energy/ · Developer portal: https://developer.leap.energy/ ·
-Status: https://status.leap.energy/ · Backed by: Union Square Ventures
+**Areas:** Company · Energy · Electricity · Virtual Power Plant · Demand Response · Distributed Energy Resources · Grid Services · Energy Markets · Battery Storage · EV Charging · Smart Buildings · Metering
 
-## Identity note
+## Leap on APIs.io
 
-This repo was created by the VC-portfolio pipeline as a stub pointing at `leapwallet.io` (Leap Wallet,
-a Cosmos crypto wallet backed by CoinFund and Pantera that announced shutdown effective 2026-05-28),
-with `accel`, `creandum` and `union-square-ventures` listed as backers. The Union Square Ventures
-portfolio company named Leap is the energy/VPP platform at `leap.energy` (Series A led by USV, January
-2020), which is the company profiled here. The Accel and Creandum attributions could not be verified
-against either company and were removed.
+Everything profiled for Leap is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/leap/](https://apis.io/providers/leap/)** — or go straight to one of the APIs or properties below.
 
-## APIs
+### APIs (11)
 
-Seven versioned services on one host pair (`https://api.leap.energy`, staging
-`https://api.staging.leap.energy`), all authorized with a portal-issued bearer API key. 42 operations
-across the published OpenAPI definitions.
+- [Leap create meters API](https://apis.io/apis/leap/leap-create-meters-api/) — The create meters API from Leap — 4 operation(s) for create meters.
+- [Leap Group Dispatches API](https://apis.io/apis/leap/leap-group-dispatches-api/) — Endpoints for group dispatches
+- [Leap Meter Details API](https://apis.io/apis/leap/leap-meter-details-api/) — The Meter Details API from Leap — 2 operation(s) for meter details.
+- [Leap Meter Dispatches API](https://apis.io/apis/leap/leap-meter-dispatches-api/) — Endpoints for meter dispatches
+- [Leap meter enrollment API](https://apis.io/apis/leap/leap-meter-enrollment-api/) — The meter enrollment API from Leap — 2 operation(s) for meter enrollment.
+- [Leap Nominations API](https://apis.io/apis/leap/leap-nominations-api/) — The nominations API from Leap — 5 operation(s) for nominations.
+- [Leap Performance API](https://apis.io/apis/leap/leap-performance-api/) — The performance API from Leap — 1 operation(s) for performance.
+- [Leap provisional assets API](https://apis.io/apis/leap/leap-provisional-assets-api/) — The provisional assets API from Leap — 2 operation(s) for provisional assets.
+- [Leap Revenue API](https://apis.io/apis/leap/leap-revenue-api/) — The revenue API from Leap — 8 operation(s) for revenue.
+- [Leap Webhooks API](https://apis.io/apis/leap/leap-webhooks-api/) — The webhooks API from Leap — 3 operation(s) for webhooks.
+- [Leap Interval Data Upload API](https://apis.io/apis/leap/leap-interval-data-upload-api/) — The interval_data_upload API from Leap — 6 operation(s) for interval_data_upload.
 
-| API | Spec |
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### AsyncAPI (1)
+
+Event-driven and webhook contracts.
+
+- [Leap Webhook Events](https://apis.io/asyncapis/leap/leap-events-asyncapi/)
+
+#### Event channels (4)
+
+Individual events and webhooks the provider emits.
+
+- [group-level dispatch webhook URL](https://apis.io/channels/leap/group-level-dispatch-webhook-url/)
+- [partner receiver_url](https://apis.io/channels/leap/leap-webhook-events-partner-receiver-url/)
+- [meter-level dispatch webhook URL](https://apis.io/channels/leap/meter-level-dispatch-webhook-url/)
+- [partner receiver_url](https://apis.io/channels/leap/partner-receiver-url/)
+
+#### MCP servers (1)
+
+Model Context Protocol servers that expose the API to agents.
+
+- [leap](https://apis.io/servers/leap/leap/)
+
+#### Collections (10)
+
+Postman and Open Collection request collections.
+
+- [create meters API](https://apis.io/collections/leap/open-leap-create-meters-api/)
+- [create meters group-dispatches API](https://apis.io/collections/leap/open-leap-group-dispatches-api/)
+- [create meters Meter Details API](https://apis.io/collections/leap/open-leap-meter-details-api/)
+- [create meters meter-dispatches API](https://apis.io/collections/leap/open-leap-meter-dispatches-api/)
+- [create meters meter enrollment API](https://apis.io/collections/leap/open-leap-meter-enrollment-api/)
+- [create meters nominations API](https://apis.io/collections/leap/open-leap-nominations-api/)
+- [create meters performance API](https://apis.io/collections/leap/open-leap-performance-api/)
+- [create meters provisional assets API](https://apis.io/collections/leap/open-leap-provisional-assets-api/)
+- [create meters revenue API](https://apis.io/collections/leap/open-leap-revenue-api/)
+- [create meters webhooks API](https://apis.io/collections/leap/open-leap-webhooks-api/)
+
+#### Overlays (7)
+
+OpenAPI overlays, including conversational phrasing for each operation.
+
+- [Leap Create Meters Overlay](https://apis.io/overlays/leap/leap-create-meters-overlay/)
+- [Leap Dispatching Overlay](https://apis.io/overlays/leap/leap-dispatching-overlay/)
+- [Leap Enrollments Overlay](https://apis.io/overlays/leap/leap-enrollments-overlay/)
+- [Leap Meters Overlay](https://apis.io/overlays/leap/leap-meters-overlay/)
+- [Leap Nominations Overlay](https://apis.io/overlays/leap/leap-nominations-overlay/)
+- [Leap Settlement Overlay](https://apis.io/overlays/leap/leap-settlement-overlay/)
+- [Leap Webhooks Overlay](https://apis.io/overlays/leap/leap-webhooks-overlay/)
+
+#### Security (2)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [Leap Authentication](https://apis.io/security/leap/leap-authentication/)
+- [Leap Domain Security](https://apis.io/security/leap/leap-domain-security/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://www.leap.energy/)
+- [Documentation](https://developer.leap.energy/docs/home)
+- [Getting started](https://developer.leap.energy/docs/getting-started)
+- [API reference](https://developer.leap.energy/reference/)
+- [Sign up](https://partner.leap.energy/)
+- [Support](https://support.leap.energy/support/solutions)
+- [Blog](https://www.leap.energy/blog)
+- [Terms of service](https://www.leap.energy/terms-of-service)
+- [Privacy policy](https://www.leap.energy/privacy-policy)
+- [Status](https://status.leap.energy/)
+
+## API Evangelist rating
+
+**Kin Score 45.7** — developing · rubric 0.25.0 · scored 2026-10-23
+
+| Facet | Score |
 |---|---|
-| Meter Details | `openapi/leap-meters-openapi-original.yml` |
-| Meter Enrollment | `openapi/leap-enrollments-openapi-original.yml` |
-| Create Meters (bulk) | `openapi/leap-create-meters-openapi-original.yml` |
-| Dispatch v2 | `openapi/leap-dispatching-openapi-original.yml` |
-| Meter Nominations | `openapi/leap-nominations-openapi-original.yml` |
-| Revenue & Analytics | `openapi/leap-settlement-openapi-original.yml` |
-| Webhook Subscriptions | `openapi/leap-webhooks-openapi-original.yml` |
+| Discoverability | 78.6 |
+| Contract quality | 65.5 |
+| Contract governance | 4.5 |
+| Operational transparency | 39.5 |
+| Developer ergonomics | 44.6 |
+| Access clarity | 21.1 |
 
-## Artifacts
+**Agent readiness 28.7** — agent-ready
 
-`asyncapi/` · `authentication/` · `changelog/` · `components/` · `conformance/` · `conventions/` ·
-`data-model/` · `errors/` · `lifecycle/` · `llms/` · `mcp/` · `openapi/` · `overlays/` · `packages/` ·
-`sandbox/` · `security/` · `skills/` · `well-known/`
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | — |
+| Reversibility Documented | — |
+| MCP Server | — |
+| Auth Clarity | bearer (partial credit) |
+| Idempotency | — |
+| Error Semantics | verified |
+| OpenAPI Examples | verified |
+| Rate Limit Signal | — |
+| Event Surface Described | derived (partial credit) |
+| Agent Skills | derived (partial credit) |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | — |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
+| Pagination Ratio | — |
+| Operation Distinctiveness | distinct |
 
-Notable findings: Leap publishes a real `llms.txt`, a dated changelog with a named sunset date for
-Meters API v1 (2026-10-31), a full staging environment with synthetic CAISO/NYISO demo utilities, and
-a seven-event webhook catalog. It publishes no SDKs, no GitHub organization, no `/.well-known/`
-documents, no idempotency mechanism, no rate-limit signalling, and no compliance certifications.
+**Regulatory alignment 20.5** — Energy & Utilities
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/leap/](https://apis.io/providers/leap/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for Leap: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/leap/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
