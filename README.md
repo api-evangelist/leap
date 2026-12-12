@@ -90,11 +90,12 @@ Everything profiled for Leap is published on APIs.io rather than in this reposit
 
 Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
 
-#### AsyncAPI (1)
+#### AsyncAPI (2)
 
 Event-driven and webhook contracts.
 
 - [Leap Webhook Events](https://apis.io/asyncapis/leap/leap-events-asyncapi/)
+- [Leap Webhooks](https://apis.io/asyncapis/leap/leap-webhooks/)
 
 #### Event channels (4)
 
@@ -110,6 +111,49 @@ Individual events and webhooks the provider emits.
 Model Context Protocol servers that expose the API to agents.
 
 - [leap](https://apis.io/servers/leap/leap/)
+
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [Leap Agentic Access](https://apis.io/agentic-access/leap/leap-agentic-access/)
+
+#### JSON Schema (47)
+
+The data models the API reads and writes.
+
+- [CommunicationTestMeterDispatchRequest](https://apis.io/schemas/leap/leap-communication-test-meter-dispatch-request/)
+- [CommunicationTestMeterDispatchResponse](https://apis.io/schemas/leap/leap-communication-test-meter-dispatch-response/)
+- [CreateAssetRequest](https://apis.io/schemas/leap/leap-create-asset-request/)
+- [CreateMeterBatchJobRequest](https://apis.io/schemas/leap/leap-create-meter-batch-job-request/)
+- [GetIntervalDataFilePreviewResponse](https://apis.io/schemas/leap/leap-get-interval-data-file-preview-response/)
+- [getMeterNominationSuggestions_200_response_suggestions_inner](https://apis.io/schemas/leap/leap-get-meter-nomination-suggestions-200-response-suggestions-inner/)
+- [GetUploadIngestionErrorsResponse](https://apis.io/schemas/leap/leap-get-upload-ingestion-errors-response/)
+- [GetUploadsResponse](https://apis.io/schemas/leap/leap-get-uploads-response/)
+- [IngestionResponse](https://apis.io/schemas/leap/leap-ingestion-response/)
+- [JobAndAssets](https://apis.io/schemas/leap/leap-job-and-assets/)
+- [ListMeterDetailsResponse](https://apis.io/schemas/leap/leap-list-meter-details-response/)
+- [ListProvisionalAssetsFiltersResponse](https://apis.io/schemas/leap/leap-list-provisional-assets-filters-response/)
+- [ListProvisionalAssetsResponse](https://apis.io/schemas/leap/leap-list-provisional-assets-response/)
+- [MeterDetailsResponse](https://apis.io/schemas/leap/leap-meter-details-response/)
+- [MeterEnrollmentResponse](https://apis.io/schemas/leap/leap-meter-enrollment-response/)
+- [MeterFilterRequest](https://apis.io/schemas/leap/leap-meter-filter-request/)
+- [MeterJobFiltersResponse](https://apis.io/schemas/leap/leap-meter-job-filters-response/)
+- [MonthlyUnresponsiveMetersRequest](https://apis.io/schemas/leap/leap-monthly-unresponsive-meters-request/)
+- [MonthlyUnresponsiveMetersResponse](https://apis.io/schemas/leap/leap-monthly-unresponsive-meters-response/)
+- [PagedJobs](https://apis.io/schemas/leap/leap-paged-jobs/)
+- [PeriodicMarketGroupAggregationResponse](https://apis.io/schemas/leap/leap-periodic-market-group-aggregation-response/)
+- [PeriodicMeterAggregationResponse](https://apis.io/schemas/leap/leap-periodic-meter-aggregation-response/)
+- [PeriodicReportResponse](https://apis.io/schemas/leap/leap-periodic-report-response/)
+- [PeriodicSearchAggregationRequest](https://apis.io/schemas/leap/leap-periodic-search-aggregation-request/)
+- [PeriodicUtilityAggregationResponse](https://apis.io/schemas/leap/leap-periodic-utility-aggregation-response/)
+- …and 22 more published on APIs.io
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Leap Context](https://apis.io/jsonld/leap/leap-context/)
 
 #### Collections (10)
 
@@ -138,6 +182,12 @@ OpenAPI overlays, including conversational phrasing for each operation.
 - [Leap Settlement Overlay](https://apis.io/overlays/leap/leap-settlement-overlay/)
 - [Leap Webhooks Overlay](https://apis.io/overlays/leap/leap-webhooks-overlay/)
 
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Leap API Rules](https://apis.io/rules/leap/leap-rules/)
+
 #### Security (2)
 
 Authentication, trust centre, and vulnerability disclosure.
@@ -162,18 +212,18 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 45.7** — developing · rubric 0.25.0 · scored 2026-10-23
+**Kin Score 51.9** — developing · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 78.6 |
-| Contract quality | 65.5 |
-| Contract governance | 4.5 |
-| Operational transparency | 39.5 |
-| Developer ergonomics | 44.6 |
-| Access clarity | 21.1 |
+| Contract quality | 66.3 |
+| Contract governance | 18.2 |
+| Operational transparency | 40.5 |
+| Developer ergonomics | 58.9 |
+| Access clarity | 31.9 |
 
-**Agent readiness 28.7** — agent-ready
+**Agent readiness 30.8** — agent-ready
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -186,20 +236,25 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Error Semantics | verified |
 | OpenAPI Examples | verified |
 | Rate Limit Signal | — |
-| Event Surface Described | derived (partial credit) |
+| Event Surface Described | verified |
 | Agent Skills | derived (partial credit) |
 | Well Known Catalog | — |
 | Consent Identity | — |
 | Agent Card | — |
-| Dry Run Mode | — |
+| Dry Run Mode | yes |
 | Delegated Identity | — |
 | Protected Resource Metadata | — |
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
 | Pagination Ratio | — |
 | Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 20.5** — Energy & Utilities
+**Regulatory alignment 15.6** — Energy & Utilities
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/leap/](https://apis.io/providers/leap/).
 
